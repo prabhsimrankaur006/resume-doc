@@ -1,0 +1,69 @@
+# ---------- Security & Secrets ----------
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------- Python Virtual Environments & Cache ----------
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+wheels/
+*.whl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+ipynb_checkpoints/
+
+# ---------- Data & Databases (local/generated) ----------
+*.db
+*.sqlite3
+*.log
+*.tmp
+
+# ---------- Node / Frontend ----------
+node_modules/
+dist/
+.vite/
+.vite-cache/
+*.tsbuildinfo
+.eslintcache
+
+# ---------- Azure / Agentic runtime artifacts ----------
+.azure/
+.agents/
+.cache/
+*.transport
+*.request
+
+# ---------- IDE & OS Files ----------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---------- Utility & Local Scripts ----------
+generate_pdf.py
+
+# ---------- Test & Log outputs ----------
+*.pdf
+!tests/sample_resumes/*.pdf
+.watchmanconfig
